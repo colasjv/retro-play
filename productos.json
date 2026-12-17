@@ -1,0 +1,40 @@
+{
+    "currency": "€",
+    "products": [
+        {
+            "SKU": "SNES01",
+            "title": "Super Mario World",
+            "platform": "SNES",
+            "price": "34.90",
+            "stock": 3
+        },
+        {
+            "SKU": "N6401",
+            "title": "Mario Kart 64",
+            "platform": "Nintendo 64",
+            "price": "49.95",
+            "stock": 2
+        },
+        {
+            "SKU": "PS101",
+            "title": "Crash Bandicoot",
+            "platform": "PlayStation",
+            "price": "24.50",
+            "stock": 5
+        },
+        {
+            "SKU": "GB01",
+            "title": "Pokémon Rojo",
+            "platform": "Game Boy",
+            "price": "59.00",
+            "stock": 1
+        },
+        {
+            "SKU": "MD01",
+            "title": "Sonic the Hedgehog",
+            "platform": "Mega Drive",
+            "price": "19.99",
+            "stock": 4
+        }
+    ]
+}
